@@ -9,7 +9,8 @@
   - hover => tooltip avec nom de la région et valeur de l'écart en % (et en CHF ?)
   - clic => passage à la vue de détail d'une région (TODO à décrire)
     
-## Evolution dans le temps
+
+## Evolution des écarts dans le temps
 
 - valeurs affichées : écart en % sur les salaires médians
   - [je pense que c'est mieux de montrer en % au lieu des valeurs en CHF, car les valeurs en CHF contiennent également l'évolution des salaires, ce qui pourrait masquer l'évolution des inégalités dans le temps]
@@ -20,6 +21,18 @@
   - masquer / afficher une série (en cliquant sur le nom de la série dans la légende)
   - région : boutons radio, valeur par défaut = Suisse
 - interactions : tooltip sur chaque point ? avec valeur + nom de la série
+- représentation alternative : l'utilisateur choisit la position professionnelle et on affiche 1 série par région
+
+
+## Comparaison des salaires
+
+- valeurs affichées : salaires en CHF de l'année 2022. Médiane, P10, P25, P75, P90 représentés en tant que boxplot.
+- graphique : plusieurs paires de boxplots, cf. graphiques Cyrill dans eda.ipynb :
+	- chaque paire est composée d'un boxplot pour les 5 valeurs des salaires des hommes et d'un boxplot pour les 5 valeurs des salaires des femmes, côte à côte. Celui des hommes est en bleu (foncé) et celui des femmes en rose (clair).
+	- on affiche une paire de boxplots par critère de l'axe des abscisses (Grande région ou Position professionnelle, en fonction du critère fixe)
+- contrôles : sélection du critère fixe :
+	- soit une Position professionnelle (par ex. "Cadre inférieur") => le graphique montre les comparaisons des salaires des Cadres inférieurs par Grande région. Valeur par défaut pour la Position professionnelle = Toutes
+	- soit une Grande région (par ex. "Zürich") => le graphique montre les comparaisons des salaires de Zürich par position professionnelle. Valeur par défaut pour la Grande région = Suisse
 
 
 ## Divers
