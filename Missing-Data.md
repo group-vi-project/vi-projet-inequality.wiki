@@ -26,6 +26,11 @@ Responsable de l'exécution des travaux    19
 Cadre inférieur                           15  
 Cadre supérieur et moyen                  13  
 
+**In "Sexe":**  
+Femmes          39  
+Hommes           7  
+Sexe - total     1  
+
 
 The most missing values can be found in the data from year 2018 (2x more than the other years) and in the region of Ticino (betwenn 2x to 23x more than the other regions). The positions do not show big outliers when counting the missing values. This leads to the conclusion, that the missing values is really linked to the organization of the surveys , and that this was constraint by certain circumstances in 2018, as well as in generally in the region Ticino. Reasons could be the lack of personal or financial ressources to execute the surveys.
 
