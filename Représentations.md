@@ -28,7 +28,7 @@
 	- Ordonnées : valeur de l'écart salarial médian en %
 		- Le but ici est d'afficher l'évolution de cet écart, on évite donc d'afficher les valeurs en CHF, car les valeurs en CHF contiennent également l'évolution des salaires, ce qui pourrait masquer l'évolution des inégalités dans le temps
 - Encodage :
-	- Couleur et style de trait : série (position prof ou région). Le style de trait permet aux personnes daltoniennes ou souffrant d'achromatopsie (pas de couleur) de distinguer les séries
+	- Couleur et style de trait et de point : série (position prof ou région). Le style de trait et de point permet aux personnes daltoniennes ou souffrant d'achromatopsie (pas de couleur) de distinguer les séries
 	- Position du point par rapport à l'année et à la valeur de l'écart
 - Sélection (selon Stasko) ...ou plutôt l'inverse : dé-sélection des séries à cacher
 - Détails à la demande en tooltip (valeur)
