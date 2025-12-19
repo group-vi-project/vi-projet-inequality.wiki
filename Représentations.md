@@ -1,4 +1,3 @@
-
 ## Layout général
 
 - Navigation d'une page à l'autre avec les boutons sur la gauche, on met en évidence l'icône de la page sur laquelle on se trouve.
@@ -9,6 +8,7 @@
 - Filtre sur l'année : Slider horizontal placé en bas, comme d'habitude dans l'axe des abscisses d'un graphique
 - On voit toujours où on se trouve, on sait intuitivement qu'on peut revenir en arrière en choisissant la page / le sélecteur précédemment visité -> "Reversibilité", l'utilisateur est encouragé à explorer
 - Détails à la demande : tooltips
+- Data/ink ratio réduit au minimum
 
 
 ## Carte de la Suisse découpée en grandes régions
@@ -16,10 +16,15 @@
 - Affichage des inégalités par region géographique / représentation spatiale
 - Encodage de la valeur (écart salarial médian en %) par couleurs :
 	- Convention : blanc = neutre = 0. Jaune - orange - rouge => écart de plus en plus grave / important. Gris = pas de données.
-	- Ecart négatif = femmes gagnent plus que les hommes. On a évité d'utiliser le vert, car on ne voulait pas l'associer à quelque chose de "bon". Couleur plus "neutre" : violet.
+	- Écart négatif = femmes gagnent plus que les hommes. On a évité d'utiliser le vert, car on ne voulait pas l'associer à quelque chose de "bon". Couleur plus "neutre" : violet.
 	- Palette de couleurs adaptée aux daltoniens. Pour les personnes souffrant d'achromatopsie (pas de couleur), il faudrait ajouter un pattern pour les écarts négatifs et pour l'absence de données.
-	- Echelle définie sur les valeurs min et max de tout le dataset -> elle reste fixe lorsqu'on change de position prof / année
-    
+	- Échelle définie sur les valeurs min et max de tout le dataset -> elle reste fixe lorsqu'on change de position prof / année
+- Data/ink ratio réduit au minimum. Pas d'indication des noms des villes, car on suppose que notre public cible connaît bien la géographie de la Suisse
+- Pas réussi à implémenter : clic sur une région, menu contextuel pour explorer les données de la région (cf. maquettes) : 
+	- Evolution de cette région
+	- Comparaison avec les autres régions
+	- Comparaison des positions professionnelles de cette région
+
 
 ## Evolution des écarts dans le temps
 
@@ -36,7 +41,9 @@
 
 ## Comparaison des salaires
 
-- Type d'affichage : boxplots pour l'affichage des valeurs médianes, percentiles P10, P25, P75, P90
+- Type d'affichage :
+	- Boxplots pour l'affichage des valeurs médianes, percentiles P10, P25, P75, P90
+	- Les boxplots sont le "best practice" pour la visualisation de données de distribution statistique
 - Encodage :
 	- Couleur : sexe. Couleurs choisies pour qu'elles soient distinguables même par les daltoniens ou avec achromatopsie
 	- Position sur l'axe vertical:
